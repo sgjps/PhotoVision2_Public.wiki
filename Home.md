@@ -1,4 +1,4 @@
-Welcome to the PhotoVision2_Public wiki!
+PhotoVision2
 
 To Do:
 * BatchConverter - Watermark(image)
