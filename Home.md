@@ -1,6 +1,8 @@
 PhotoVision2
 
 To Do:
-* BatchConverter - Watermark(image)
-* BatchConverter - Compression Level on conversion output
 * "Save file" option on Image Browser
+
+Done:
+* 2403 | BatchConverter - Watermark(image)
+* 2403 | BatchConverter - Compression Level on conversion output
