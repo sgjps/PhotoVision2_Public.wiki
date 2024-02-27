@@ -1,7 +1,8 @@
 PhotoVision2
 
 To Do:
-* "Save file" option on Image Browser
+* Print
+* Scan
 
 Done:
 * 2403 | BatchConverter - Watermark(image)
